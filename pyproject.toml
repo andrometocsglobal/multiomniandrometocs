@@ -7,7 +7,7 @@ name = "multiomniandrometocs"
 version = "0.1.1"
 description = "Omnidimensional formulas (AP, GP, HP, geometry), multi-omnidimensional segments and hybrid data structures and algorithms, with exact answers kept apart from estimates."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [{ name = "Kumaran Kanniappan" }]

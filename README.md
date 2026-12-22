@@ -2,7 +2,7 @@
 
 Kumaran Kanniappan's omnidimensional formulas for the four families (AP, GP, HP and geometry),
 multi-omnidimensional segments, and hybrid data structures and algorithms built on them.
-Pure Python 3.9+, no dependencies. Step-by-step examples are in [USAGE.md](https://github.com/andrometocsglobal/multiomniandrometocs/blob/main/USAGE.md). A JavaScript/TypeScript library with the same API shape
+Pure Python 3.10+, no dependencies. Step-by-step examples are in [USAGE.md](https://github.com/andrometocsglobal/multiomniandrometocs/blob/main/USAGE.md). A JavaScript/TypeScript library with the same API shape
 (camelCase names) and the same JSON format lives next to this one.
 
 ```python
