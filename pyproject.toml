@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multiomniandrometocs"
+version = "0.1.1"
+description = "Omnidimensional formulas (AP, GP, HP, geometry), multi-omnidimensional segments and hybrid data structures and algorithms, with exact answers kept apart from estimates."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Kumaran Kanniappan" }]
+keywords = ["arithmetic progression", "geometric progression", "harmonic progression", "power sums", "omnidimensional", "data structures", "fenwick", "closed form"]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Repository = "https://github.com/andrometocsglobal/multiomniandrometocs"
+Usage = "https://github.com/andrometocsglobal/multiomniandrometocs/blob/main/USAGE.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
